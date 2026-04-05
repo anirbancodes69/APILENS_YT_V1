@@ -1,0 +1,268 @@
+/* =========================
+   Base Reset + Typography
+========================= */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: #f5f7fb;
+  margin: 0;
+  color: #111827;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+p {
+  margin: 4px 0;
+}
+
+/* =========================
+   Layout
+========================= */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+.title {
+  font-size: 28px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.left, .right {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* =========================
+   Form
+========================= */
+.form {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.form h2 {
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  outline: none;
+}
+
+#checkbox {
+  width: auto;
+  margin-right: 8px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #4f46e5;
+}
+
+textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* =========================
+   Button
+========================= */
+button {
+  background: #4f46e5;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #4338ca;
+}
+
+/* =========================
+   Error
+========================= */
+.error {
+  color: #e11d48;
+  font-size: 12px;
+  margin-bottom: 8px;
+  display: block;
+}
+
+/* =========================
+   Cards (Endpoints)
+========================= */
+.card {
+  background: white;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  word-break: break-word;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+}
+
+/* Header row inside card */
+.row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Endpoint title */
+.card h3 {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* =========================
+   Status
+========================= */
+.active {
+  color: #16a34a;
+  font-weight: 500;
+}
+
+.inactive {
+  color: #dc2626;
+  font-weight: 500;
+}
+
+/* =========================
+   Meta Text
+========================= */
+.meta {
+  font-size: 13px;
+  color: #555;
+}
+
+/* =========================
+   Method Badge (optional)
+========================= */
+.method {
+  background: #eef2ff;
+  color: #4f46e5;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12px;
+  margin-right: 6px;
+}
+
+/* =========================
+   Responsive Design
+========================= */
+
+/* Tablet */
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .container {
+    padding: 15px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  input,
+  select,
+  textarea {
+    font-size: 16px; /* prevents zoom on iOS */
+  }
+
+  button {
+    width: 100%;
+  }
+
+  .row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+}
+
+/* =========================
+   Status Badge
+========================= */
+.status {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.fail {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* =========================
+   Logs
+========================= */
+.logs {
+  margin-top: 10px;
+}
+
+.log-title {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 5px;
+}
+
+.log-item {
+  font-size: 12px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  margin-bottom: 4px;
+  display: inline-block;
+  margin-right: 5px;
+}
+
+.log-success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.log-fail {
+  background: #fee2e2;
+  color: #991b1b;
+}
