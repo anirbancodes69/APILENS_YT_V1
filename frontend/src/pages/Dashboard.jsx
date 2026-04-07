@@ -12,7 +12,7 @@ export default function Dashboard() {
 
     const interval = setInterval(() => {
       loadEndpoints();
-    }, 5000); // every 5 sec
+    }, 60000); // every 60 sec
 
     return () => clearInterval(interval);
   }, []);

@@ -28,6 +28,9 @@ class EndpointController extends Controller
 
         $data['next_run_at'] = now(); // run immediately
 
+
+        $data['project_id'] = $request->user()->projects->first()->id;
+
         $endpoint = Endpoint::create($data);
 
         return response()->json([
